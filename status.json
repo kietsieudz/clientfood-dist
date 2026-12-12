@@ -1,9 +1,9 @@
 {
-    "allowed":  false,
+    "allowed":  true,
     "minVersion":  "1.0.0",
     "latestVersion":  "1.0.0",
     "expireUtc":  "",
-    "message":  "Thu khoa",
+    "message":  "",
     "downloadUrl":  "",
     "revoked":  [
 
