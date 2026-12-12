@@ -1,9 +1,9 @@
 {
-    "allowed":  true,
+    "allowed":  false,
     "minVersion":  "1.0.0",
     "latestVersion":  "1.0.0",
     "expireUtc":  "",
-    "message":  "",
+    "message":  "Tam dung ban dung thu de kiem tra khoa tu xa.",
     "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.0/ClientFood-1.0.0.zip",
     "revoked":  [
 
