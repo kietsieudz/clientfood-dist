@@ -1,10 +1,10 @@
 {
     "allowed":  true,
-    "minVersion":  "1.0.1",
-    "latestVersion":  "1.0.1",
+    "minVersion":  "1.0.2",
+    "latestVersion":  "1.0.2",
     "expireUtc":  "",
-    "message":  "Ban cap nhat moi",
-    "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.1/ClientFood-1.0.1.zip",
+    "message":  "Ban 1.0.2 - test cap nhat",
+    "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.2/ClientFood-1.0.2.zip",
     "revoked":  [
 
                 ],
