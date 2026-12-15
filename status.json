@@ -6,6 +6,6 @@
     "message":  "Ban 1.0.4 - Nhat do: mon Nhat don len tren cho de sap; skill/item rieng tung boss (nut Sua o the boss); tu thoat & vao lai khi lag dung im qua lau; sua bot di vong khi chuyen map",
     "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.4/ClientFood-1.0.4.zip",
     "revoked":  [],
-    "allowList":  ["423C1592EE"],
-    "grants":  [{ "code": "423C1592EE", "groups": ["hangngay"] }]
+    "allowList":  ["423C1592EE", "8C2591CF7B"],
+    "grants":  [{ "code": "423C1592EE", "groups": ["hangngay"] }, { "code": "8C2591CF7B", "groups": ["all"] }]
 }
