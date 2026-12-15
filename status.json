@@ -5,7 +5,7 @@
     "expireUtc":  "",
     "message":  "Ban 1.0.5 - Khoa tinh nang theo ma may (popup bao ro khi chua cap phep); tat logo + hinh nen splash; auto-login + chong lag luon mo; license an han 6h khi mat song/bao tri; cac auto mac dinh TAT.",
     "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.5/ClientFood-1.0.5.zip",
-    "revoked":  [],
-    "allowList":  ["423C1592EE", "8C2591CF7B", "76C1AE73D4"],
-    "grants":  [{ "code": "423C1592EE", "groups": ["hangngay"] }, { "code": "8C2591CF7B", "groups": ["all"] }, { "code": "76C1AE73D4", "groups": ["all"] }]
+    "revoked":  ["8C2591CF7B"],
+    "allowList":  ["423C1592EE", "76C1AE73D4"],
+    "grants":  [{ "code": "423C1592EE", "groups": ["hangngay"] }, { "code": "76C1AE73D4", "groups": ["all"] }]
 }
