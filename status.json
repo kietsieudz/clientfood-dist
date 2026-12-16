@@ -1,10 +1,10 @@
 {
     "allowed":  true,
-    "minVersion":  "1.0.8",
-    "latestVersion":  "1.0.8",
+    "minVersion":  "1.0.9",
+    "latestVersion":  "1.0.9",
     "expireUtc":  "",
-    "message":  "Ban 1.0.8 - Them tuy chon 'Tu doi khu khi het quai' trong tab AUTO (mac dinh TAT: dung cho quai hoi roi danh tiep).",
-    "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.8/ClientFood-1.0.8.zip",
+    "message":  "Ban 1.0.9 - Sua loi auto dung Trai than long bi dung lien tuc (gan dung dong ho buff 10 phut)",
+    "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.9/ClientFood-1.0.9.zip",
     "revoked":  [],
     "allowList":  ["423C1592EE", "76C1AE73D4", "8C2591CF7B", "3CF5915405"],
     "grants":  [{ "code": "423C1592EE", "groups": ["hangngay"] }, { "code": "76C1AE73D4", "groups": ["all"] }, { "code": "8C2591CF7B", "groups": ["all"] }, { "code": "3CF5915405", "groups": ["hangngay"] }]
