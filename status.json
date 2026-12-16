@@ -1,10 +1,10 @@
 {
     "allowed":  true,
-    "minVersion":  "1.0.6",
-    "latestVersion":  "1.0.6",
+    "minVersion":  "1.0.7",
+    "latestVersion":  "1.0.7",
     "expireUtc":  "",
-    "message":  "Ban 1.0.6 - Khi bi thu quyen nhom nao thi cac nut tinh nang nhom do tu dong TAT (giong nut San Boss).",
-    "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.6/ClientFood-1.0.6.zip",
+    "message":  "Ban 1.0.7 - Sua loi NV Bo Mong (may quyen hangngay): toi map quai nhung dung im khong danh.",
+    "downloadUrl":  "https://github.com/kietsieudz/clientfood-dist/releases/download/v1.0.7/ClientFood-1.0.7.zip",
     "revoked":  [],
     "allowList":  ["423C1592EE", "76C1AE73D4", "8C2591CF7B", "3CF5915405"],
     "grants":  [{ "code": "423C1592EE", "groups": ["hangngay"] }, { "code": "76C1AE73D4", "groups": ["all"] }, { "code": "8C2591CF7B", "groups": ["all"] }, { "code": "3CF5915405", "groups": ["hangngay"] }]
