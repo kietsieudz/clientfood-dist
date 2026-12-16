@@ -1,6 +1,6 @@
 {
     "allowed":  true,
-    "minVersion":  "1.0.7",
+    "minVersion":  "1.0.8",
     "latestVersion":  "1.0.8",
     "expireUtc":  "",
     "message":  "Ban 1.0.8 - Them tuy chon 'Tu doi khu khi het quai' trong tab AUTO (mac dinh TAT: dung cho quai hoi roi danh tiep).",
